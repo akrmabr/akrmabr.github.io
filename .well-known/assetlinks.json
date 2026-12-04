@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.akrmabr.twa",
+      "sha256_cert_fingerprints": [
+        "B1:E2:CC:48:36:CD:D6:91:DF:C8:F7:6D:EC:E5:08:F1:30:33:95:AA:B3:FF:A0:30:4A:75:CD:A1:8B:96:9C:B0"
+      ]
+    }
+  }
+]
